@@ -1,0 +1,45 @@
+{
+  "festival": "Sankranthi 2027",
+  "states": [
+    {
+      "state": "Andhra Pradesh & Telangana",
+      "regions": [],
+      "websites": [],
+      "harvest": "negative",
+      "business": "subdued in rural, steady in urban",
+      "cultural": "positive",
+      "overall": "The festival period is characterized by a stark contrast between rural agricultural strain and unwavering cultural celebration. Due to the El Ni\u00f1o-induced monsoon deficit, harvest sentiment is negative as crop yields face moisture stress across key agricultural tracts. Consequently, rural business liquidity is subdued; however, urban centers maintain steady consumer demand. Despite these economic headwinds in the farming belts, cultural sentiment remains thoroughly positive, marked by enthusiastic family reunions, traditional kite flying, and vibrant community rituals.",
+      "reason": "El Ni\u00f1o-induced monsoon deficit leading to agricultural stress, contrasted with urban consumer resilience and strong cultural traditions."
+    },
+    {
+      "state": "Tamil Nadu",
+      "regions": [],
+      "websites": [],
+      "harvest": "negative",
+      "business": "cautious in rural, healthy in urban",
+      "cultural": "positive",
+      "overall": "Tamil Nadu's Pongal celebrations unfold against a backdrop of agrarian caution and robust urban-commercial activity. Agricultural sentiment leans negative as water deficits in the Cauvery delta and dry-land regions weigh on primary harvest expectations. On the business front, while rural markets reflect this crop stress, urban hubs like Chennai and Madurai register healthy retail movement supported by festive bonuses and consumer spending. Culturally, the state displays profound resilience, with traditional Pongal observances and thanksgiving rituals proceeding with undiminished zeal.",
+      "reason": "Water deficits in the Cauvery delta impacting harvest, alongside steady urban retail activity and resilient cultural practices."
+    },
+    {
+      "state": "Karnataka",
+      "regions": [],
+      "websites": [],
+      "harvest": "negative",
+      "business": "mixed (contraction in rural agro-retail, stable in urban)",
+      "cultural": "positive",
+      "overall": "Karnataka experiences a tale of two economies during Makara Sankranthi, tempered by an underlying backdrop of climate-driven agricultural stress. Harvest sentiment is negative due to poor yields and dry conditions in North Karnataka and parts of the interior. Business sentiment is similarly mixed, showing contraction in rural agro-retail but stability in major tech and commercial hubs. Culturally, the festival retains its rich traditional warmth, anchored by the exchange of Ellu-Bella and community festivities that remain insulated from economic pressures.",
+      "reason": "Poor yields and dry conditions in North Karnataka creating agrarian stress, balanced by stable urban hubs and strong traditions."
+    },
+    {
+      "state": "Kerala",
+      "regions": [],
+      "websites": [],
+      "harvest": "neutral",
+      "business": "positive",
+      "cultural": "positive",
+      "overall": "Kerala presents a unique dynamic during the mid-January festival window, as Makar Sankranthi aligns primarily with spiritual tourism rather than a core agrarian harvest cycle. Harvest sentiment remains largely neutral, unaffected directly by the broader regional crop stress. Business sentiment is distinctly positive, significantly boosted by the peak Makaravilakku season and massive influx of pilgrims driving hospitality and retail trades. Culturally, the state experiences high spiritual and community engagement centered around temple observances and the Sabarimala pilgrimage.",
+      "reason": "Focus on spiritual tourism and the Makaravilakku season rather than a core agrarian harvest, driving positive hospitality and retail trades."
+    }
+  ]
+}
